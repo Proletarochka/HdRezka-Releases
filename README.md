@@ -2,7 +2,7 @@
 
 Официальный репозиторий публичных релизов нативных клиентов **Rezka** для Android, Android TV, iOS / iPadOS, macOS и Windows.
 
-## 🚀 Актуальный релиз: [v1.0.31](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.0.31) (2026-11-24)
+## 🚀 Актуальный релиз: [v1.0.32](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.0.32) (2026-11-28)
 
 ## 📥 Скачать свежие версии
 
