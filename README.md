@@ -2,7 +2,7 @@
 
 Официальный репозиторий публичных релизов нативных клиентов **Rezka** для Android, Android TV, iOS / iPadOS, macOS и Windows.
 
-## 🚀 Актуальный релиз: [v1.0.32](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.0.32) (2026-11-28)
+## 🚀 Актуальный релиз: [v1.0.33](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.0.33) (2026-11-29)
 
 ## 📥 Скачать свежие версии
 
@@ -16,7 +16,7 @@
 | **Apple iOS / iPadOS** | iPhone и iPad (SideStore / AltStore / TrollStore) | [Rezka.ipa](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/Rezka.ipa) | IPA | 31.5 МБ |
 | **macOS (Apple Silicon)** | Mac на чипах M1 и новее | [rezka-desktop-arm64.dmg](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/rezka-desktop-arm64.dmg) | DMG | 174.9 МБ |
 | **macOS (Intel)** | Mac на процессорах Intel x86_64 (без торрентов) | [rezka-desktop-x64.dmg](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/rezka-desktop-x64.dmg) | DMG | 175.1 МБ |
-| **Windows** | ПК на Windows (x64) | [rezka-desktop-x64.msi](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/rezka-desktop-x64.msi) | MSI | 170.3 МБ |
+| **Windows** | ПК на Windows (x64) | [rezka-desktop-x64.msi](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/rezka-desktop-x64.msi) | MSI | 170.4 МБ |
 
 ## 📝 Примечания по установке
 
