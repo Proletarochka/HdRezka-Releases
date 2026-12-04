@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.33",
-          "buildVersion": "33",
-          "date": "2026-11-29T03:19:49Z",
-          "localizedDescription": "Релиз HDRezka v1.0.33",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.33/Rezka.ipa",
-          "size": 33051684,
+          "version": "1.0.34",
+          "buildVersion": "34",
+          "date": "2026-12-04T20:09:11Z",
+          "localizedDescription": "Релиз HDRezka v1.0.34",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.34/Rezka.ipa",
+          "size": 33075874,
           "minOSVersion": "17.0"
         }
       ],
