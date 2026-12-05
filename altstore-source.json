@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.35",
-          "buildVersion": "35",
-          "date": "2026-12-05T20:22:22Z",
-          "localizedDescription": "Восстановлена работа VideoHub (актуальные заголовки Referer/Origin, таймаут 4.5s и логирование HTTP-ошибок) и синхронизирован полноэкранный режим плеера на macOS и планшетах.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.35/Rezka.ipa",
-          "size": 33072900,
+          "version": "1.0.36",
+          "buildVersion": "36",
+          "date": "2026-12-05T21:00:48Z",
+          "localizedDescription": "Исправлено воспроизведение и скачивание с VideoHub (убраны заголовки Origin/Referer для okcdn.ru, вызывавшие HTTP 400).",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.36/Rezka.ipa",
+          "size": 33073580,
           "minOSVersion": "17.0"
         }
       ],
