@@ -2,11 +2,11 @@
 
 Официальный репозиторий публичных релизов нативных клиентов **Rezka** для Android, Android TV, iOS / iPadOS, macOS и Windows.
 
-## 🚀 Актуальный релиз: [v1.0.35](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.0.35) (2026-12-05)
+## 🚀 Актуальный релиз: [v1.0.36](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.0.36) (2026-12-05)
 
 ### Что нового
 
-Восстановлена работа VideoHub (актуальные заголовки Referer/Origin, таймаут 4.5s и логирование HTTP-ошибок) и синхронизирован полноэкранный режим плеера на macOS и планшетах.
+Исправлено воспроизведение и скачивание с VideoHub (убраны заголовки Origin/Referer для okcdn.ru, вызывавшие HTTP 400).
 
 ## 📥 Скачать свежие версии
 
