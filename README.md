@@ -2,7 +2,11 @@
 
 Официальный репозиторий публичных релизов нативных клиентов **Rezka** для Android, Android TV, iOS / iPadOS, macOS и Windows.
 
-## 🚀 Актуальный релиз: [v1.0.37](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.0.37) (2026-12-12)
+## 🚀 Актуальный релиз: [v1.0.38](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.0.38) (2026-12-13)
+
+### Что нового
+
+Исправлен шторм повторных записей в Firestore при исчерпании квоты (добавлен общий cooldown и коалесцирование на Desktop/Android), исправлено ложное логирование отмены корутин в live-поиске Android как error.
 
 ## 📥 Скачать свежие версии
 
