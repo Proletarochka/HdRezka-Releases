@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.38",
-          "buildVersion": "38",
-          "date": "2026-12-13T13:55:25Z",
-          "localizedDescription": "Исправлен шторм повторных записей в Firestore при исчерпании квоты (добавлен общий cooldown и коалесцирование на Desktop/Android), исправлено ложное логирование отмены корутин в live-поиске Android как error.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.38/Rezka.ipa",
-          "size": 33073579,
+          "version": "1.0.39",
+          "buildVersion": "39",
+          "date": "2026-12-14T08:16:15Z",
+          "localizedDescription": "Релиз HDRezka v1.0.39",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.39/Rezka.ipa",
+          "size": 33072025,
           "minOSVersion": "17.0"
         }
       ],
