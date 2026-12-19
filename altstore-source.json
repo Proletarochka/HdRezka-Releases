@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.42",
-          "buildVersion": "42",
-          "date": "2026-12-16T21:31:32Z",
-          "localizedDescription": "Релиз HDRezka v1.0.42",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.42/Rezka.ipa",
-          "size": 33106889,
+          "version": "1.0.43",
+          "buildVersion": "43",
+          "date": "2026-12-19T18:33:25Z",
+          "localizedDescription": "Исправлен проброс отмены корутин/задач в провайдерах и репозитории (без лишней ротации зеркала), улучшена инициализация KCEF на macOS, добавлена защита от повторного автопереключения следующей серии на iOS и исправлена гонка скачивания обновлений на Desktop.",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.43/Rezka.ipa",
+          "size": 33106908,
           "minOSVersion": "17.0"
         }
       ],
