@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.47",
-          "buildVersion": "47",
-          "date": "2026-12-23T19:53:10Z",
-          "localizedDescription": "Исправлены таймауты поиска через Кинопоиск, подмешивание заголовков для внешних каталогов (Кинопоиск/IMDb) и пагинация с кнопкой «Загрузить ещё» и повтором при ошибке во всех вкладках поиска (HDRezka, Кинопоиск, IMDb) на Android, Desktop и iOS.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.47/Rezka.ipa",
-          "size": 33123161,
+          "version": "1.0.48",
+          "buildVersion": "48",
+          "date": "2026-12-23T20:23:55Z",
+          "localizedDescription": "Исправлена ложная пагинация каталога на последней странице (hasNextPage), отключена ротация зеркал при HTTP 404, добавлена глобальная пауза при бане IP со стороны HDRezka (без повторного перебора зеркал), исправлено ложное срабатывание Cloudflare Turnstile на Android TV/Mobile/Tablet.",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.48/Rezka.ipa",
+          "size": 33122905,
           "minOSVersion": "17.0"
         }
       ],
