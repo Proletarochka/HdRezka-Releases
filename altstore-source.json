@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.48",
-          "buildVersion": "48",
-          "date": "2026-12-23T20:23:55Z",
-          "localizedDescription": "Исправлена ложная пагинация каталога на последней странице (hasNextPage), отключена ротация зеркал при HTTP 404, добавлена глобальная пауза при бане IP со стороны HDRezka (без повторного перебора зеркал), исправлено ложное срабатывание Cloudflare Turnstile на Android TV/Mobile/Tablet.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.48/Rezka.ipa",
-          "size": 33122905,
+          "version": "1.0.49",
+          "buildVersion": "49",
+          "date": "2026-12-23T21:47:37Z",
+          "localizedDescription": "Обновлён User-Agent до актуального Chrome/136.0.0.0 во всех клиентах для устранения ложных блокировок HTTP 403 со стороны HDRezka.",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.49/Rezka.ipa",
+          "size": 33122956,
           "minOSVersion": "17.0"
         }
       ],
