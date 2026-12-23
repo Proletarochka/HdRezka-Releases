@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.46",
-          "buildVersion": "46",
-          "date": "2026-12-23T13:46:09Z",
-          "localizedDescription": "Добавлены DNS fallback для Collaps/VideoHub и автоматические повторы при SSL/connect/5xx ошибках прокси манифестов и сегментов на Android и iOS.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.46/Rezka.ipa",
-          "size": 33112865,
+          "version": "1.0.47",
+          "buildVersion": "47",
+          "date": "2026-12-23T19:53:10Z",
+          "localizedDescription": "Исправлены таймауты поиска через Кинопоиск, подмешивание заголовков для внешних каталогов (Кинопоиск/IMDb) и пагинация с кнопкой «Загрузить ещё» и повтором при ошибке во всех вкладках поиска (HDRezka, Кинопоиск, IMDb) на Android, Desktop и iOS.",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.0.47/Rezka.ipa",
+          "size": 33123161,
           "minOSVersion": "17.0"
         }
       ],
