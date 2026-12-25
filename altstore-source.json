@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.0",
-          "buildVersion": "50",
-          "date": "2026-12-24T13:24:00Z",
-          "localizedDescription": "Устранены каскадные таймауты и повторные запросы при недоступности VideoHub (cooldown 60 с, дедупликация параллельных запросов и пропуск дублирующего fallback на Android, Desktop и iOS), а также отфильтрованы ложные crash-отчёты фоновой выгрузки памяти (cached low_memory) на Android/TV.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.0/Rezka.ipa",
-          "size": 33131993,
+          "version": "1.1.1",
+          "buildVersion": "51",
+          "date": "2026-12-25T11:58:04Z",
+          "localizedDescription": "Устранён краш ArrayIndexOutOfBoundsException в RezkaCookieJar при параллельных запросах OkHttp на Android/TV и Desktop (синхронизирован доступ к хранилищу и сохранению cookie).",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.1/Rezka.ipa",
+          "size": 33131991,
           "minOSVersion": "17.0"
         }
       ],
