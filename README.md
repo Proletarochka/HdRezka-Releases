@@ -2,11 +2,14 @@
 
 Официальный репозиторий публичных релизов нативных клиентов **Rezka** для Android, Android TV, iOS / iPadOS, macOS и Windows.
 
-## 🚀 Актуальный релиз: [v1.1.1](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.1.1) (2026-12-25)
+## 🚀 Актуальный релиз: [v1.1.2](https://github.com/Proletarochka/HdRezka-Releases/releases/tag/v1.1.2) (2026-12-26)
 
 ### Что нового
 
-Устранён краш ArrayIndexOutOfBoundsException в RezkaCookieJar при параллельных запросах OkHttp на Android/TV и Desktop (синхронизирован доступ к хранилищу и сохранению cookie).
+- Детекция login-gated зеркал и автоматический пропуск при проверке и failover (Android, iOS, Desktop)
+- VideoHub: настроены таймауты/cooldown и исправлено постоянное частичное кэширование ProviderRouter
+- Каталог Кинопоиска: улучшена обработка таймаутов и 504, отмены запросов/сброса фильтров и fallback на IMDb
+- Android/Desktop: понижен уровень лога для ожидаемых ответов об анонсах CDN
 
 ## 📥 Скачать свежие версии
 
@@ -20,7 +23,7 @@
 | **Apple iOS / iPadOS** | iPhone и iPad (SideStore / AltStore / TrollStore) | [Rezka.ipa](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/Rezka.ipa) | IPA | 31.6 МБ |
 | **macOS (Apple Silicon)** | Mac на чипах M1 и новее | [rezka-desktop-arm64.dmg](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/rezka-desktop-arm64.dmg) | DMG | 175.1 МБ |
 | **macOS (Intel)** | Mac на процессорах Intel x86_64 (без торрентов) | [rezka-desktop-x64.dmg](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/rezka-desktop-x64.dmg) | DMG | 175.3 МБ |
-| **Windows** | ПК на Windows (x64) | [rezka-desktop-x64.msi](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/rezka-desktop-x64.msi) | MSI | 170.5 МБ |
+| **Windows** | ПК на Windows (x64) | [rezka-desktop-x64.msi](https://github.com/Proletarochka/HdRezka-Releases/releases/latest/download/rezka-desktop-x64.msi) | MSI | 170.6 МБ |
 
 ## 📝 Примечания по установке
 
