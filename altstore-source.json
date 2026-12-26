@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.1",
-          "buildVersion": "51",
-          "date": "2026-12-25T11:58:04Z",
-          "localizedDescription": "Устранён краш ArrayIndexOutOfBoundsException в RezkaCookieJar при параллельных запросах OkHttp на Android/TV и Desktop (синхронизирован доступ к хранилищу и сохранению cookie).",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.1/Rezka.ipa",
-          "size": 33131991,
+          "version": "1.1.2",
+          "buildVersion": "52",
+          "date": "2026-12-26T12:56:01Z",
+          "localizedDescription": "- Детекция login-gated зеркал и автоматический пропуск при проверке и failover (Android, iOS, Desktop)\n- VideoHub: настроены таймауты/cooldown и исправлено постоянное частичное кэширование ProviderRouter\n- Каталог Кинопоиска: улучшена обработка таймаутов и 504, отмены запросов/сброса фильтров и fallback на IMDb\n- Android/Desktop: понижен уровень лога для ожидаемых ответов об анонсах CDN",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.2/Rezka.ipa",
+          "size": 33150609,
           "minOSVersion": "17.0"
         }
       ],
