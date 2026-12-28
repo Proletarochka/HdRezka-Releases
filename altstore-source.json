@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.3",
-          "buildVersion": "53",
-          "date": "2026-12-27T13:19:02Z",
-          "localizedDescription": "Исправления плеера и сети: остановка воспроизведения при сбое fallback на промо-ролик, быстрый отказ при истёкших TLS-сертификатах, улучшенный cooldown переключения зеркал и увеличенный таймаут чтения прокси на iOS.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.3/Rezka.ipa",
-          "size": 33157692,
+          "version": "1.1.4",
+          "buildVersion": "54",
+          "date": "2026-12-28T15:56:35Z",
+          "localizedDescription": "Исправления диагностики, сети и плеера: приоритет крашнувшегося потока в MetricKit на iOS, быстрый failover при HTTP 5xx от Anubis, экспоненциальный cooldown зеркал и расширенный failover, перебор альтернативных озвучек HDRezka при promo-заглушке Collaps и ретрай сбросов соединений в локальном прокси.",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.4/Rezka.ipa",
+          "size": 33163550,
           "minOSVersion": "17.0"
         }
       ],
