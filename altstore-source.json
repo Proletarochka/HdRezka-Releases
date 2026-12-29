@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.4",
-          "buildVersion": "54",
-          "date": "2026-12-28T15:56:35Z",
-          "localizedDescription": "Исправления диагностики, сети и плеера: приоритет крашнувшегося потока в MetricKit на iOS, быстрый failover при HTTP 5xx от Anubis, экспоненциальный cooldown зеркал и расширенный failover, перебор альтернативных озвучек HDRezka при promo-заглушке Collaps и ретрай сбросов соединений в локальном прокси.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.4/Rezka.ipa",
-          "size": 33163550,
+          "version": "1.1.5",
+          "buildVersion": "55",
+          "date": "2026-12-29T12:56:49Z",
+          "localizedDescription": "Улучшена диагностика ошибок воспроизведения на Android (ExoPlayer) и iOS (AVPlayer): в телеметрию добавлены реальный HTTP-статус ответа и домен CDN (включая разворачивание локального прокси).",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.5/Rezka.ipa",
+          "size": 33163065,
           "minOSVersion": "17.0"
         }
       ],
