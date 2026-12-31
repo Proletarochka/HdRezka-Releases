@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.7",
-          "buildVersion": "57",
-          "date": "2026-12-31T17:08:52Z",
-          "localizedDescription": "Добавлен раздел «ТВ» (Live TV) для Android TV: 15 рабочих российских телеканалов без VPN (ТНТ, Первый канал, Россия 1, НТВ, Пятница!, Матч! Премьер и др.), поддержка собственных IPTV M3U-плейлистов, параллельный HLS-префетч для стабильного старта ТНТ, встроенный FFmpeg-декодер MP2-аудио и переключение каналов пультом с боковым списком. Для остальных платформ (Mobile, Tablet, iOS, Desktop) — синхронизация версии до 1.1.7 без функциональных изменений.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.7/Rezka.ipa",
-          "size": 33177683,
+          "version": "1.1.8",
+          "buildVersion": "58",
+          "date": "2026-12-31T18:32:25Z",
+          "localizedDescription": "Android & Android TV: добавлен апскейлинг видео — автоматическое переключение HDMI-режима (720p/1080p, 50/60 Гц) для аппаратного апскейлинга телевизором (Samsung Quantum Processor 4K и др.) и OpenGL-шейдер AMD FidelityFX CAS для SD-потоков (<=576p). Android TV (Live TV): исправлен таймаут запуска ТНТ на Chromecast (быстрая подготовка для префетча и таймаут 30 с), исправлено ложное сообщение о геоблоке при таймауте основного источника и добавлено логирование сетевых запросов Live TV в Axiom. Для остальных платформ (iOS, Desktop) — синхронизация версии до 1.1.8.",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.8/Rezka.ipa",
+          "size": 33177682,
           "minOSVersion": "17.0"
         }
       ],
