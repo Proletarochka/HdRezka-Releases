@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.8",
-          "buildVersion": "58",
-          "date": "2026-12-31T18:32:25Z",
-          "localizedDescription": "Android & Android TV: добавлен апскейлинг видео — автоматическое переключение HDMI-режима (720p/1080p, 50/60 Гц) для аппаратного апскейлинга телевизором (Samsung Quantum Processor 4K и др.) и OpenGL-шейдер AMD FidelityFX CAS для SD-потоков (<=576p). Android TV (Live TV): исправлен таймаут запуска ТНТ на Chromecast (быстрая подготовка для префетча и таймаут 30 с), исправлено ложное сообщение о геоблоке при таймауте основного источника и добавлено логирование сетевых запросов Live TV в Axiom. Для остальных платформ (iOS, Desktop) — синхронизация версии до 1.1.8.",
-          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.8/Rezka.ipa",
-          "size": 33177682,
+          "version": "1.1.9",
+          "buildVersion": "59",
+          "date": "2026-12-31T19:35:15Z",
+          "localizedDescription": "Android TV: исправленный мягкий бикубический SD-шейдер с отдельным переключателем (выкл по умолчанию), опция автоподбора HDMI для апскейла ТВ, официальный источник ТНТ Online (HD, РФ) через Rutube.",
+          "downloadURL": "https://github.com/Proletarochka/HdRezka-Releases/releases/download/v1.1.9/Rezka.ipa",
+          "size": 33177683,
           "minOSVersion": "17.0"
         }
       ],
